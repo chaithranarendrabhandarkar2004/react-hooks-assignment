@@ -1,0 +1,10 @@
+.app{
+  width:95% ;
+  height: 97vh;
+  background-color: aliceblue;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  
+}

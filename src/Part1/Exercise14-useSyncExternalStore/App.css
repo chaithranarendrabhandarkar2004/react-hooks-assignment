@@ -1,0 +1,8 @@
+.app{
+  width: 98%;
+  height: 97vh;
+  background-color: aquamarine;
+  font-size: 100px;
+  display: flex;
+  align-items: center;
+}

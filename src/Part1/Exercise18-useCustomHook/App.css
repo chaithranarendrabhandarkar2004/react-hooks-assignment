@@ -1,0 +1,47 @@
+.app{
+  width: 99%;
+  height: 97vh;
+  background-color: rgb(248, 237, 222);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+input{
+  position: relative;
+  width: 350px;
+  height: 40px;
+  margin: 30px;
+  font-size: 30px;
+}
+
+h2{
+  width: auto;
+  background-color: rgb(95, 40, 40);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+}
+
+h1{
+  width: auto;
+  background-color: rgb(95, 40, 40);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+p{
+  width: 150px;
+  height: 50px;
+  background-color: rgb(165, 82, 23);
+  color:white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 40px;
+}

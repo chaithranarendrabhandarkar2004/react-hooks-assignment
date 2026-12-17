@@ -1,0 +1,14 @@
+.app{
+  width: 98%;
+  height: 97vh;
+  background-color: antiquewhite;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+
+button{
+  margin: 30px;
+}
